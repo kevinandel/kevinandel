@@ -1,7 +1,7 @@
 # Hi there! 👋
 
 - 📫 You can reach me at [kevinandeljosy11@gmail.com](mailto:kevinandeljosy11@gmail.com).
-- 📲 [Click Here](https://myportfoliofinal-rho.vercel.app/) to visit my portfolio.
+- 📲 [Click Here](https://kevinandeljosy.vercel.app) to visit my portfolio.
 
 ## Technologies I Work With
 
